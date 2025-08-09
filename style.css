@@ -1,0 +1,73 @@
+body {
+  background: #4b0082;
+  color: #fff;
+  font-family: 'Creepster', cursive;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+#quiz-container {
+  padding: 40px;
+}
+
+#question-number {
+  font-size: 13rem;
+  color: #b14eff;
+  animation: fadeInScale 1s ease forwards;
+}
+
+.hidden {
+  display: none;
+}
+
+#question-area h2 {
+  font-size: 5rem;
+  color: orange;
+  margin-bottom: 30px;
+}
+
+.option-btn {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: white;
+  font-size: 1rem;
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.option-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #feb47b, #ff7e5f);
+}
+
+.option-btn:active {
+  transform: scale(0.95);
+}
+
+#monster {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#monster img {
+  width: 120px;
+  transition: transform 0.3s ease;
+}
+
+/* Animations */
+@keyframes fadeInScale {
+  0% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes monsterGrow {
+  0% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.5); }
+  100% { transform: translateX(-50%) scale(1); }
+}
